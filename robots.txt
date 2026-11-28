@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://federico-russo-psi.vercel.app/sitemap.xml
+Sitemap: https://federico-russo-psi.github.io/sitemap.xml
